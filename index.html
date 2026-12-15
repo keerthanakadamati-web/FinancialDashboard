@@ -1,112 +1,40 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#101d32" />
-  <meta name="description" content="A practical 15-point production delay prevention checklist for manufacturing owners. Find gaps before they become costly delays." />
-  <title>Production Delay Prevention Checklist | PlantReady</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d32">
+<meta name="description" content="A practical 15-point production delay prevention checklist for manufacturing business owners. Identify operational gaps before they affect output and delivery.">
+<title>Free Production Delay Prevention Checklist | AI Automation for Manufacturing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement"><span class="pulse"></span> FREE MANUFACTURING RESOURCE <span class="announcement-note">Built for owners, plant heads & production managers</span></div>
-  <header class="nav wrap">
-    <a class="brand" href="#" aria-label="PlantReady home"><span class="brand-mark">P</span><span>plant<span class="brand-light">ready</span></span></a>
-    <a class="nav-link" href="#checklist">Explore the checklist <span>↗</span></a>
-  </header>
-
-  <main>
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-line"></span> THE PRODUCTION CONTROL PLAYBOOK</div>
-        <h1>Stop production delays <span>before they start.</span></h1>
-        <p class="hero-lead">A practical 15-point checklist to help you spot the small gaps that turn into missed deadlines, idle machines and costly rework.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#checklist">Get the free checklist <span>↓</span></a>
-          <a class="text-link" href="#why-it-matters">See what it covers <span>→</span></a>
-        </div>
-        <div class="proof-row"><div class="avatars"><span>✓</span><span>✓</span><span>✓</span></div><span>Simple checks. Better production control.</span></div>
-      </div>
-      <div class="hero-visual" aria-label="Production readiness dashboard illustration">
-        <div class="visual-glow"></div>
-        <div class="dashboard">
-          <div class="dash-top"><div><span class="live-dot"></span><span class="dash-label">DAILY PRODUCTION PULSE</span></div><span class="dash-date">SHIFT A · TODAY</span></div>
-          <div class="dash-title">Readiness overview <span class="dash-status">● IN CONTROL</span></div>
-          <div class="metric-grid">
-            <div class="metric"><span>Material readiness</span><strong>94<span>%</span></strong><div class="bar"><i style="width:94%"></i></div></div>
-            <div class="metric"><span>Machine availability</span><strong>98<span>%</span></strong><div class="bar blue"><i style="width:98%"></i></div></div>
-          </div>
-          <div class="dash-divider"></div>
-          <div class="task-head"><span>PRE-SHIFT CHECKS</span><span>03 / 04</span></div>
-          <div class="task"><span class="check checked">✓</span><span>Raw materials verified</span><b>Ready</b></div>
-          <div class="task"><span class="check checked">✓</span><span>Machine inspection done</span><b>Ready</b></div>
-          <div class="task"><span class="check checked">✓</span><span>Team & targets aligned</span><b>Ready</b></div>
-          <div class="task"><span class="check pending">!</span><span>Supplier confirmation</span><b class="pending-text">Follow up</b></div>
-          <div class="dash-foot"><span class="foot-icon">↗</span><span>Catch issues early. Keep the line moving.</span></div>
-        </div>
-        <div class="floating-note"><span class="note-icon">⚡</span><span><b>One missed check</b><small>can delay an entire shift.</small></span></div>
-      </div>
-    </section>
-
-    <section class="stats wrap" id="why-it-matters">
-      <div><strong>15</strong><span>practical checks</span></div><div><strong>5</strong><span>critical production areas</span></div><div><strong>1</strong><span>clear daily routine</span></div><p>Designed to fit into your existing shop-floor workflow.</p>
-    </section>
-
-    <section class="section wrap" id="checklist">
-      <div class="section-heading">
-        <div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR FREE RESOURCE</div><h2>The Production Delay<br><span>Prevention Checklist</span></h2></div>
-        <p>Work through each item with your team. Tick off what is already in place and identify where follow-up is needed.</p>
-      </div>
-      <div class="checklist-shell">
-        <div class="checklist-top"><div><span class="mini-label">LIVE CHECKLIST</span><h3>Your daily readiness score</h3><p>Mark each check as you verify it on the shop floor.</p></div><div class="score"><strong id="score">0%</strong><span id="score-label">0 of 15 complete</span></div></div>
-        <div class="progress-track"><div id="progress-fill"></div></div>
-        <div id="checklist-groups" class="checklist-groups"></div>
-        <div class="checklist-bottom"><span><span class="legend-dot"></span> Your progress stays saved on this device.</span><button class="btn btn-outline" id="reset-checks">Reset checklist ↺</button></div>
-      </div>
-      <div class="download-strip"><div class="download-icon">↓</div><div><b>Want a copy for your next production meeting?</b><span>Print this checklist or save it as a PDF.</span></div><button class="btn btn-dark" onclick="window.print()">Print / Save PDF <span>↗</span></button></div>
-    </section>
-
-    <section class="why-section">
-      <div class="wrap why-grid">
-        <div><div class="eyebrow light"><span class="eyebrow-line"></span> FROM REACTIVE TO READY</div><h2>Delays rarely come<br>out of nowhere.</h2><p>They often start with one missed material check, one unreported machine issue or one unclear production target. A consistent routine helps your team catch those signals earlier.</p></div>
-        <div class="why-list">
-          <div><span>01</span><div><b>Fewer avoidable stoppages</b><p>Check material and machine readiness before the shift begins.</p></div></div>
-          <div><span>02</span><div><b>Clearer accountability</b><p>Make ownership, targets and follow-ups visible to the team.</p></div></div>
-          <div><span>03</span><div><b>Faster corrective action</b><p>Record delays and quality issues while the details are fresh.</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="automation wrap">
-      <div class="automation-copy"><div class="eyebrow"><span class="eyebrow-line"></span> THE NEXT STEP</div><h2>What if your routine<br>ran <span>automatically?</span></h2><p>AI-powered automation can help your team spend less time chasing updates and more time improving production.</p><a href="#assessment" class="btn btn-primary">Explore automation opportunities <span>→</span></a></div>
-      <div class="automation-cards">
-        <div class="auto-card"><span class="auto-icon green">↗</span><div><b>Inventory alerts</b><small>Know when materials fall below minimum stock.</small></div></div>
-        <div class="auto-card"><span class="auto-icon blue">▤</span><div><b>Daily production reports</b><small>Get a clear view of planned vs actual output.</small></div></div>
-        <div class="auto-card"><span class="auto-icon amber">◷</span><div><b>Delay notifications</b><small>Alert the right person when a delay is flagged.</small></div></div>
-        <div class="auto-card"><span class="auto-icon violet">⚙</span><div><b>Maintenance reminders</b><small>Keep preventive maintenance on schedule.</small></div></div>
-      </div>
-    </section>
-
-    <section class="assessment-section" id="assessment">
-      <div class="wrap assessment-grid">
-        <div><div class="eyebrow light"><span class="eyebrow-line"></span> FREE, NO-OBLIGATION SESSION</div><h2>Find the right<br><span>automation opportunities</span><br>for your plant.</h2><p>Get a practical assessment of where simple AI automation could reduce manual follow-ups, improve visibility and help prevent production delays.</p><div class="assessment-points"><span>✓ Focused on your current process</span><span>✓ Practical opportunities, not jargon</span><span>✓ No obligation to implement</span></div></div>
-        <form class="lead-form" id="lead-form">
-          <div class="form-kicker">REQUEST YOUR FREE ASSESSMENT</div><h3>Let's understand your production flow.</h3><p>Share a few details and we'll prepare a focused discussion.</p>
-          <label for="name">Your name</label><input id="name" name="name" placeholder="e.g. Rahul Sharma" required />
-          <label for="company">Company name</label><input id="company" name="company" placeholder="Your manufacturing business" required />
-          <label for="email">Work email</label><input id="email" name="email" type="email" placeholder="you@company.com" required />
-          <label for="challenge">Biggest production challenge</label><select id="challenge" name="challenge" required><option value="">Select your biggest challenge</option><option>Raw material shortages</option><option>Machine breakdowns</option><option>Production delays / missed deadlines</option><option>Manual reporting and follow-ups</option><option>Quality issues and rework</option><option>Other / not sure yet</option></select>
-          <button class="btn btn-primary form-submit" type="submit">Request my free assessment <span>→</span></button>
-          <small class="privacy-note">Your details will be used only to respond to this request.</small>
-          <div id="form-message" class="form-message" role="status"></div>
-        </form>
-      </div>
-    </section>
-  </main>
-  <footer class="footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark">P</span><span>plant<span class="brand-light">ready</span></span></a><span>Practical systems for smoother production.</span><span>© <span id="year"></span> PlantReady</span></div></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="site-header"><a class="brand" href="#home"><span class="brand-mark">P</span><span>[Your Business Name]<small>AI AUTOMATION FOR MANUFACTURING</small></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav"><a href="#home">Home</a><a href="#problem">The Problem</a><a href="#inside">What's Inside</a><a href="#how">How It Works</a><a href="#automation">AI Automation</a><a class="nav-cta" href="#lead-form">Get FREE Checklist <span>↗</span></a></nav></header>
+<main>
+<section class="hero section" id="home"><div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> FREE RESOURCE FOR MANUFACTURING BUSINESS OWNERS</div><h1>Is Your Factory Losing Time to <em>Preventable Production Delays?</em></h1><p class="hero-lead">Find the gaps before they cost you money.</p><p class="hero-text">Raw material shortages, poor planning, delayed updates and manual tracking can quietly slow down your entire operation. Use this practical 15-point checklist to spot the gaps and take action before they disrupt production.</p><div class="hero-actions"><a class="btn btn-green" href="#lead-form">GET MY FREE CHECKLIST <span>→</span></a><a class="text-link" href="#inside">See what's inside <span>↓</span></a></div><div class="hero-proof"><span class="proof-icon">✓</span><span><b>15 practical checks</b><small>Simple questions. Clear next steps.</small></span><span class="proof-divider"></span><span class="proof-icon">↗</span><span><b>Made for factory teams</b><small>Review at your own pace.</small></span></div></div>
+<div class="hero-visual"><div class="image-frame"><img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1200&q=85" alt="Modern manufacturing facility with industrial production equipment"><div class="image-caption"><span class="caption-dot"></span> BETTER VISIBILITY STARTS WITH THE RIGHT CHECKS</div></div><div class="floating-card"><div class="float-icon">▤</div><div><b>15-point factory check</b><small>Five key operational areas</small></div><span class="float-arrow">↗</span></div><div class="hero-orbit"></div></div></section>
+<div class="trust-strip"><span>BUILT AROUND THE REALITIES OF</span><b>INVENTORY</b><i></i><b>MACHINES</b><i></i><b>WORKFORCE</b><i></i><b>PRODUCTION</b><i></i><b>DELIVERY</b></div>
+<section class="section problem-section" id="problem"><div class="section-heading"><div class="eyebrow">THE HIDDEN COST OF SMALL GAPS</div><h2>Small Operational Gaps Can Create <em>Big Production Delays.</em></h2><p>One missed update can affect the next shift, the next order and the delivery promise. These are six areas worth reviewing.</p></div><div class="problem-grid">
+<article class="problem-card"><span class="card-number">01</span><div class="line-icon">▤</div><h3>Raw Material Shortages</h3><p>Missing or late materials can leave people and machines waiting.</p></article>
+<article class="problem-card"><span class="card-number">02</span><div class="line-icon">⚙</div><h3>Unexpected Machine Downtime</h3><p>Untracked maintenance and breakdowns can interrupt planned output.</p></article>
+<article class="problem-card"><span class="card-number">03</span><div class="line-icon">♙</div><h3>Workforce Scheduling Issues</h3><p>Unclear assignments or skill gaps can slow the production line.</p></article>
+<article class="problem-card"><span class="card-number">04</span><div class="line-icon">◫</div><h3>Poor Production Visibility</h3><p>Without timely updates, delays may be noticed too late.</p></article>
+<article class="problem-card"><span class="card-number">05</span><div class="line-icon">✓</div><h3>Quality Control Problems</h3><p>Late quality checks can lead to avoidable rework and waste.</p></article>
+<article class="problem-card"><span class="card-number">06</span><div class="line-icon">▧</div><h3>Manual Reporting</h3><p>Scattered spreadsheets and messages make it harder to see the full picture.</p></article>
+</div><p class="section-close">The earlier you identify these problems, the better you can manage production.</p></section>
+<section class="section checklist-section" id="inside"><div class="section-heading"><div class="eyebrow">A PRACTICAL FACTORY REVIEW</div><h2>What's Inside the <em>15-Point Checklist?</em></h2><p>Use these questions with your team to review the everyday activities that keep production moving.</p></div><div class="checklist-layout"><div class="checklist-groups">
+<div class="check-group"><div class="group-head"><span>01</span><h3>Raw Material & Inventory</h3></div><label><input type="checkbox"> Are all required raw materials available before production starts?</label><label><input type="checkbox"> Are minimum stock levels monitored?</label><label><input type="checkbox"> Are suppliers informed about upcoming material requirements?</label></div>
+<div class="check-group"><div class="group-head"><span>02</span><h3>Machine & Equipment Readiness</h3></div><label><input type="checkbox"> Are all machines inspected before the shift begins?</label><label><input type="checkbox"> Is preventive maintenance scheduled and tracked?</label><label><input type="checkbox"> Are machine breakdowns recorded and followed up?</label></div>
+<div class="check-group"><div class="group-head"><span>03</span><h3>Workforce & Production Planning</h3></div><label><input type="checkbox"> Are workers assigned to the correct production tasks?</label><label><input type="checkbox"> Are daily production targets clearly communicated?</label><label><input type="checkbox"> Is machine and labour availability checked against the production schedule?</label></div>
+<div class="check-group"><div class="group-head"><span>04</span><h3>Production Monitoring</h3></div><label><input type="checkbox"> Is actual production compared with planned production?</label><label><input type="checkbox"> Are delays identified and communicated immediately?</label><label><input type="checkbox"> Are quality issues detected before they cause major rework?</label></div>
+<div class="check-group"><div class="group-head"><span>05</span><h3>Management & Communication</h3></div><label><input type="checkbox"> Does management receive daily production updates?</label><label><input type="checkbox"> Are pending orders and delivery deadlines monitored?</label><label><input type="checkbox"> Are delay reasons recorded with responsible teams and corrective actions?</label></div>
+</div><aside class="checklist-aside"><div class="aside-icon">✓</div><div class="eyebrow">YOUR REVIEW, YOUR PACE</div><h3>Make the gaps visible.</h3><p>Tick off each question as you review it with your team. Your progress stays in this browser while you work through the list.</p><div class="progress-label"><span>Review progress</span><b id="progress-count">0 / 15</b></div><div class="progress-track"><span id="progress-bar"></span></div><ul class="benefit-list"><li>Identify operational gaps</li><li>Improve production visibility</li><li>Monitor potential delays earlier</li></ul><button class="btn btn-green btn-full" id="print-checklist">DOWNLOAD MY FREE CHECKLIST <span>↓</span></button><small class="aside-note">Opens a print-ready copy. Choose “Save as PDF” in your print dialog.</small></aside></div></section>
+<section class="section how-section" id="how"><div class="section-heading"><div class="eyebrow">SIMPLE TO GET STARTED</div><h2>How It <em>Works</em></h2><p>A quick, practical way to start reviewing your factory operations.</p></div><div class="steps"><article><span class="step-no">01</span><div class="step-icon">✎</div><h3>Enter your details</h3><p>Tell us a little about yourself and your manufacturing business.</p></article><div class="step-connector"></div><article><span class="step-no">02</span><div class="step-icon">↓</div><h3>Get the checklist</h3><p>Access the 15-point checklist and save a copy for your team.</p></article><div class="step-connector"></div><article><span class="step-no">03</span><div class="step-icon">◎</div><h3>Review factory operations</h3><p>Work through the questions and note where follow-up may help.</p></article></div></section>
+<section class="automation-section" id="automation"><div class="section section-inner"><div class="automation-copy"><div class="eyebrow eyebrow-light">BEYOND THE CHECKLIST</div><h2>What If You Could Monitor These Activities <em>Automatically?</em></h2><p>Manual tracking takes time and can make important updates harder to spot. Thoughtfully designed AI automation can help improve visibility and reduce repetitive administration—while keeping people in control.</p><a class="btn btn-green" href="#assessment">BOOK A FREE AI AUTOMATION ASSESSMENT <span>→</span></a></div><div class="automation-grid"><article><span>↗</span><h3>Smart Inventory Alerts</h3><p>Get notified when tracked stock approaches a defined threshold.</p></article><article><span>▤</span><h3>Automated Production Reports</h3><p>Bring routine production updates into a consistent report.</p></article><article><span>⚑</span><h3>Production Delay Notifications</h3><p>Route recorded delay updates to the right people.</p></article><article><span>⚙</span><h3>Machine Maintenance Reminders</h3><p>Keep planned maintenance tasks visible and on schedule.</p></article><article><span>⇄</span><h3>Order & Delivery Tracking</h3><p>Make order status and upcoming deadlines easier to follow.</p></article></div></div></section>
+<section class="section lead-section" id="lead-form"><div class="lead-intro"><div class="eyebrow">GET THE FREE RESOURCE</div><h2>Take the First Step Toward <em>More Reliable Production.</em></h2><p>Get the checklist and use it to start a practical conversation with your team.</p><div class="lead-points"><span>✓ A clear 15-point review</span><span>✓ Five essential operating areas</span><span>✓ A practical starting point for improvement</span></div><div class="contact-card"><span class="contact-symbol">✉</span><span><small>QUESTIONS?</small><b>keerthanakadamati@gmail.com</b></span></div></div><form class="lead-form" id="leadCapture"><div class="form-top"><span class="form-tag">FREE DOWNLOAD</span><h3>Get your free checklist</h3><p>Fill in your details to get started.</p></div><div class="form-grid"><label>Full Name <span>*</span><input name="name" autocomplete="name" placeholder="Your full name" required></label><label>Company Name <span>*</span><input name="company" autocomplete="organization" placeholder="Your company" required></label><label class="full">Business Email <span>*</span><input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label><label class="full">WhatsApp Number <span>*</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="Include country code" pattern="[+0-9 ()-]{8,20}" required></label><label class="full">Your Role <span>*</span><select name="role" required><option value="">Select your role</option><option>Owner</option><option>Managing Director</option><option>Production Manager</option><option>Operations Manager</option><option>Other</option></select></label></div><label class="consent"><input type="checkbox" name="consent" required><span>I agree to be contacted regarding the checklist and relevant AI automation solutions.</span></label><button class="btn btn-blue btn-full" type="submit">GET MY FREE CHECKLIST <span>→</span></button><p class="form-status" id="form-status" role="status">The download form will be activated when the secure lead database is connected. You can still print the checklist above.</p><small class="privacy-note">Your information should only be used for the purpose described above. See our <a href="privacy.html">Privacy Policy</a>.</small></form></section>
+<section class="section assessment-section" id="assessment"><div class="assessment-card"><div><div class="eyebrow eyebrow-light">LET'S EXPLORE WHAT'S POSSIBLE</div><h2>Let's Find Opportunities to <em>Automate Your Factory.</em></h2><p>Discuss repetitive tasks, reporting bottlenecks and operational visibility. An initial conversation can help identify where automation may be useful.</p></div><a class="btn btn-green" href="mailto:keerthanakadamati@gmail.com?subject=Free%20AI%20Automation%20Assessment&body=Hello%2C%20I%20would%20like%20to%20request%20a%20free%20AI%20automation%20assessment%20for%20my%20manufacturing%20business.">REQUEST MY FREE ASSESSMENT <span>↗</span></a></div></section>
+</main>
+<footer class="footer"><div class="footer-main"><div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">P</span><span>[Your Business Name]<small>AI AUTOMATION FOR MANUFACTURING</small></span></a><p>Helping manufacturing businesses simplify operations through AI and automation.</p></div><div><h4>EXPLORE</h4><a href="#problem">The Problem</a><a href="#inside">What's Inside</a><a href="#how">How It Works</a><a href="#automation">AI Automation</a></div><div><h4>GET IN TOUCH</h4><a href="mailto:keerthanakadamati@gmail.com">keerthanakadamati@gmail.com</a><span>WhatsApp: [Your WhatsApp Number]</span><a href="privacy.html">Privacy Policy</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> [Your Business Name]. All rights reserved.</span><span>Built for clearer operations and better visibility.</span></div></footer>
+<script src="script.js"></script>
+</body></html>
