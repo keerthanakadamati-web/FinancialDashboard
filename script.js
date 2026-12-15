@@ -42,6 +42,6 @@ document.getElementById("lead-form").addEventListener("submit",event=>{
  const subject=encodeURIComponent("Free production automation assessment request");
  const body=encodeURIComponent("Name: "+data.get("name")+"\nCompany: "+data.get("company")+"\nWork email: "+data.get("email")+"\nBiggest challenge: "+data.get("challenge")+"\n\nPlease contact me to discuss a free AI automation assessment.");
  document.getElementById("form-message").textContent="Your email app will open with your request ready to send. Please send the email to complete your request.";
- window.location.href="mailto:hello@plantready.example?subject="+subject+"&body="+body;
+ window.location.href="mailto:keerthanakadamati@gmail.com?subject="+subject+"&body="+body;
 });
 render();
